@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>3DB Production | Dubai's Premier Fabrication Partner</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Oswald:wght@300;400;500;700&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <!-- Vanta.js Dependencies -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.net.min.js"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2b8cee",
+                        "accent": "#00f0ff",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#0b0f15",
+                        "background-card": "#131b26",
+                    },
+                    fontFamily: {
+                        "display": ["Oswald", "sans-serif"],
+                        "body": ["Space Grotesk", "sans-serif"]
+                    },
+                    backgroundImage: {
+                        'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
+                    }
+                },
+            },
+        }
+    </script>
+    <style type="text/tailwindcss">
+        :root {
+          --primary-color: #2b8cee;
+        }::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0b0f15; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #2b8cee; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #1a6cb8; 
+        }
+        .hero-scrim {
+            background: linear-gradient(to bottom, rgba(11, 15, 21, 0.4) 0%, rgba(11, 15, 21, 0.95) 100%);
+        }
+        .text-outline {
+            -webkit-text-stroke: 1px rgba(255, 255, 255, 0.2);
+            color: transparent;
+        }
+        .parallax-section {
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+    </style>
+</head>
+
+<body
+    class="bg-background-dark text-white font-body antialiased selection:bg-primary selection:text-white overflow-x-hidden">
+    <nav
+        class="fixed top-0 w-full z-50 transition-all duration-300 bg-background-dark/80 backdrop-blur-md border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-24">
+                <div class="flex-shrink-0 flex items-center gap-2">
+                    <img src="https://azmfbhffgqqeqbxmkdqf.supabase.co/storage/v1/object/sign/Images/3db_logo_white_small.webp?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV9kMGEwNjY0NC0xYWI4LTQ1YWYtYWE0NS1kY2QwNDYzZjc2ZjUiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJJbWFnZXMvM2RiX2xvZ29fd2hpdGVfc21hbGwud2VicCIsImlhdCI6MTc3MDgyNjcyMiwiZXhwIjoxNzczNDE4NzIyfQ.Jv7SWjE_enAu8ObTKx41AdifiapX_yS6LQp0T4ZY2lA"
+                        alt="3DB Production Logo" class="h-12 w-auto" />
+                    <div class="flex flex-col justify-center">
+
+                    </div>
+                </div>
+                <div class="hidden lg:flex items-center space-x-10">
+                    <a class="text-xs font-bold uppercase tracking-[0.15em] text-gray-400 hover:text-primary transition-colors duration-300"
+                        href="#who-we-are">Who We Are</a>
+                    <a class="text-xs font-bold uppercase tracking-[0.15em] text-gray-400 hover:text-primary transition-colors duration-300"
+                        href="#team">Team</a>
+                    <a class="text-xs font-bold uppercase tracking-[0.15em] text-gray-400 hover:text-primary transition-colors duration-300"
+                        href="#services">Services</a>
+                    <a class="text-xs font-bold uppercase tracking-[0.15em] text-gray-400 hover:text-primary transition-colors duration-300"
+                        href="#partners">Partners</a>
+                </div>
+                <div class="hidden md:flex">
+                    <a class="relative group overflow-hidden bg-primary text-white px-8 py-3 rounded-sm text-xs font-bold uppercase tracking-widest transition-all shadow-[0_0_20px_rgba(43,140,238,0.3)] hover:shadow-[0_0_30px_rgba(43,140,238,0.5)]"
+                        href="#contact">
+                        <span class="relative z-10">Start Project</span>
+                        <div
+                            class="absolute inset-0 h-full w-full scale-0 rounded-sm transition-all duration-300 group-hover:scale-100 group-hover:bg-blue-600/50">
+                        </div>
+                    </a>
+                </div>
+                <div class="lg:hidden flex items-center">
+                    <button class="text-white hover:text-primary focus:outline-none">
+                        <span class="material-icons text-3xl">menu</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <header class="relative h-screen min-h-[700px] flex items-center justify-center overflow-hidden">
+        <div id="vanta-background" class="absolute inset-0 z-0"></div>
+        <div class="absolute inset-0 z-0">
+            <div class="absolute inset-0 bg-background-dark/30 hero-scrim"></div>
+            <div
+                class="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-20 mix-blend-overlay">
+            </div>
+        </div>
+        <div class="relative z-10 text-center px-4 max-w-6xl mx-auto">
+            <div
+                class="mb-6 inline-flex items-center gap-3 px-4 py-1.5 border border-primary/30 rounded-full bg-black/40 backdrop-blur-md">
+                <span class="relative flex h-2 w-2">
+                    <span
+                        class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+                </span>
+                <span class="text-[10px] font-bold text-white tracking-[0.2em] uppercase font-display">Crafting
+                    Excellence Since 2003</span>
+            </div>
+            <h1
+                class="text-6xl md:text-8xl lg:text-9xl font-display font-bold text-white leading-[0.9] mb-8 tracking-tighter">
+                BUILDING <br />
+                <span
+                    class="text-transparent bg-clip-text bg-gradient-to-r from-white via-gray-300 to-gray-500">VISIONS</span>
+                IN <span class="text-primary relative inline-block">3DB
+                    <svg class="absolute -top-6 -right-8 w-12 h-12 text-white/10" fill="currentColor"
+                        viewBox="0 0 24 24">
+                        <path
+                            d="M21 16.5C21 16.88 20.79 17.21 20.47 17.38L12.57 21.82C12.41 21.94 12.21 22 12 22C11.79 22 11.59 21.94 11.43 21.82L3.53 17.38C3.21 17.21 3 16.88 3 16.5V7.5C3 7.12 3.21 6.79 3.53 6.62L11.43 2.18C11.59 2.06 11.79 2 12 2C12.21 2 12.41 2.06 12.57 2.18L20.47 6.62C20.79 6.79 21 7.12 21 7.5V16.5Z">
+                        </path>
+                    </svg>
+                </span>
+            </h1>
+            <p
+                class="text-lg md:text-xl text-gray-400 max-w-3xl mx-auto mb-12 font-light leading-relaxed border-l-2 border-primary pl-6 text-left md:text-center md:border-l-0 md:pl-0">
+                A leading event production company established in Dubai. We transform ambitious designs into tangible
+                realities using state-of-the-art technology and master craftsmanship.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-6 justify-center items-center">
+                <a class="group relative px-8 py-4 bg-white text-background-dark font-display font-bold text-sm uppercase tracking-widest overflow-hidden"
+                    href="#who-we-are">
+                    <div
+                        class="absolute inset-0 w-0 bg-primary transition-all duration-[250ms] ease-out group-hover:w-full">
+                    </div>
+                    <span class="relative group-hover:text-white transition-colors duration-200">Discover 3DB</span>
+                </a>
+                <div class="w-px h-12 bg-white/10 hidden sm:block"></div>
+                <a class="flex items-center gap-4 group cursor-pointer text-gray-400 hover:text-white transition-colors"
+                    href="https://www.youtube.com/watch?v=placeholder">
+                    <div
+                        class="w-12 h-12 rounded-full border border-white/20 flex items-center justify-center group-hover:border-primary group-hover:bg-primary/10 transition-all">
+                        <span class="material-icons text-xl group-hover:text-primary">play_arrow</span>
+                    </div>
+                    <span class="text-xs font-bold uppercase tracking-wider">Watch Showreel</span>
+                </a>
+            </div>
+        </div>
+        <div class="absolute bottom-0 left-0 w-full h-32 bg-gradient-to-t from-background-dark to-transparent z-10">
+        </div>
+    </header>
+    <section class="py-24 bg-background-dark relative" id="who-we-are">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
+                <div class="lg:col-span-5 relative">
+                    <span
+                        class="text-primary font-display font-bold text-sm tracking-[0.2em] uppercase mb-4 block">About
+                        Us</span>
+                    <h2 class="text-5xl md:text-7xl font-display font-bold text-white uppercase leading-[0.9] mb-8">
+                        We Are <br /><span class="text-blue-500">Creators</span>
+                    </h2>
+                    <div
+                        class="absolute -left-20 top-20 text-[200px] font-display font-bold text-white/5 -z-10 select-none">
+                        3DB</div>
+                </div>
+                <div class="lg:col-span-7 space-y-8 pt-4">
+                    <p class="text-2xl md:text-3xl text-gray-200 font-light leading-tight">
+                        Welcome to <span class="text-white font-medium">3DB</span> – a leading event production company
+                        established in 2003 by Eddie Mulrainey.
+                    </p>
+                    <div
+                        class="grid grid-cols-1 md:grid-cols-2 gap-8 text-gray-400 text-sm leading-relaxed border-t border-white/10 pt-8">
+                        <p>At 3DB, we are proud of our reputation for world-class delivery and professional standards.
+                            Our commitment to excellence has made us a trusted name in the industry, allowing us to play
+                            a vital role in a diverse range of events across the Middle East and beyond.</p>
+                        <p>What sets us apart is our personable approach. We believe in building strong relationships
+                            with our clients. This dedication to collaboration has fostered a loyal client base that has
+                            been with us since our founding days.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="py-24 bg-[#0e1219]" id="team">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16">
+                <div>
+                    <h2 class="text-4xl md:text-5xl font-display font-bold text-white uppercase tracking-tight">People
+                        Behind <span class="text-primary">Success</span></h2>
+                    <p class="text-gray-400 mt-4 max-w-xl">Our team of experienced professionals brings creativity,
+                        innovation, and technical expertise to every project.</p>
+                </div>
+                <div class="hidden md:block w-32 h-1 bg-gradient-to-r from-primary to-transparent"></div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="group relative overflow-hidden rounded-sm bg-background-card">
+                    <div
+                        class="aspect-[3/4] overflow-hidden grayscale group-hover:grayscale-0 transition-all duration-500">
+                        <img alt="Eddie Mulrainey"
+                            class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-110"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVeJ5JY0WE4C7duvK64eUploUoqkor9cSLktDFT8GnfvBLhSq0FZR_GUbVhtOaAnVljxwa0UWBmWgdumIYyrzDPsexZoO6EfJ7Qn-cSS9QFxGX3AYHCKzqpydFQZIA4U59u8E4nJhqAiMOZnC2rTwiEB4WmydqzJ5Ox_aebO5Pn5QfCL35lR7MdV1x1McmHRG63BsehmW7k1pLa9NQMJV0130c8M8hnXxKEBP7EmFQJpIcxiecyZb3xLKAkcHecfhyd0fYdrX7R3I" />
+                    </div>
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent opacity-80">
+                    </div>
+                    <div
+                        class="absolute bottom-0 left-0 w-full p-6 border-b-4 border-transparent group-hover:border-primary transition-colors duration-300 bg-background-dark/80 backdrop-blur-sm">
+                        <h3 class="text-xl font-display font-bold text-white uppercase tracking-wider">Eddie Mulrainey
+                        </h3>
+                        <p class="text-primary text-xs font-bold uppercase tracking-widest mt-1">Founder</p>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-sm bg-background-card">
+                    <div
+                        class="aspect-[3/4] overflow-hidden grayscale group-hover:grayscale-0 transition-all duration-500">
+                        <img alt="Matt Dale"
+                            class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-110"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCOfXZqEEIxFvlA4Hl8oQXTWYNSl9W8uNgmFlYkkwSPwegU4LsmCepTETAzhfiaOZLsy1UbE8_nHRAZqfEaKHF0gn2P5x_cXVrGyVCNTN8Tax3CDCd6LIYWuaQ5pf1G8BS8FSNRc55bKI7ZEMfjGk00r7fkyxNZjBeN_FevD57tlFQsxM0ZBk1UDYKqGVbV9AdtM5pcrR_L3uvDxkODmkM2VTYagDJWhTMP4pzdwgZhrd5kXf3WrDnWjitSXjjMXuC9Zmnp2GmN8iA" />
+                    </div>
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent opacity-80">
+                    </div>
+                    <div
+                        class="absolute bottom-0 left-0 w-full p-6 border-b-4 border-transparent group-hover:border-primary transition-colors duration-300 bg-background-dark/80 backdrop-blur-sm">
+                        <h3 class="text-xl font-display font-bold text-white uppercase tracking-wider">Matt Dale</h3>
+                        <p class="text-primary text-xs font-bold uppercase tracking-widest mt-1">Managing Director</p>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-sm bg-background-card">
+                    <div
+                        class="aspect-[3/4] overflow-hidden grayscale group-hover:grayscale-0 transition-all duration-500">
+                        <img alt="Stuart Andrews"
+                            class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-110"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqd_qhHDtlIqJN4a1mTGXzmJjOcRYj40gLtzYBBj5HPAFOHfYyXmcqf-pGqKULFWlnXgCh8xL7Exb47pZU1maSG3gyIW2qA-QY09LC97YBMf-ix01wylEeXU8t1B0L2VPuXjE3z6-f59V-0Xgry8Qvp3azs30Ccr0iMYWHY3RZEOs8JO5LB4LEtZ67VOO6lXs8e0p08S7hs80frhr8Aj1L2J4NcpZRu2BNppfLcFXjK1FkcxEXhTe1xKigDHXvfP8-wSII2mswTTg" />
+                    </div>
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent opacity-80">
+                    </div>
+                    <div
+                        class="absolute bottom-0 left-0 w-full p-6 border-b-4 border-transparent group-hover:border-primary transition-colors duration-300 bg-background-dark/80 backdrop-blur-sm">
+                        <h3 class="text-xl font-display font-bold text-white uppercase tracking-wider">Stuart Andrews
+                        </h3>
+                        <p class="text-primary text-xs font-bold uppercase tracking-widest mt-1">Technical Director</p>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-sm bg-background-card">
+                    <div
+                        class="aspect-[3/4] overflow-hidden grayscale group-hover:grayscale-0 transition-all duration-500">
+                        <img alt="Jamie Watkins"
+                            class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-110"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuNz82iUPHgZ35_lYCDjTFykIO4t9byYijPZj0FznIw3sYf9X7q-v6kr99Ar2EKCmhQCHBurmrPvbiFtcHuYgbaNL8K6wQZCIx-ZzOjcpCJIGDDyd5_8c_XtkEdwxKcHzSDk6tLaFa9b_sLzlDAR757W7yHjr8ecD5uHt7eq9jLjMMgZg_UUXdgPVGS7--r7nTnJ7AWenwa0107xJghOh2ni3rT32p55FwsAW9vAoEMJ-boH_aycUi8R79CjizxkanOVwlB_VxRwg" />
+                    </div>
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent opacity-80">
+                    </div>
+                    <div
+                        class="absolute bottom-0 left-0 w-full p-6 border-b-4 border-transparent group-hover:border-primary transition-colors duration-300 bg-background-dark/80 backdrop-blur-sm">
+                        <h3 class="text-xl font-display font-bold text-white uppercase tracking-wider">Jamie Watkins
+                        </h3>
+                        <p class="text-primary text-xs font-bold uppercase tracking-widest mt-1">Head of Production</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="relative h-[80vh] flex items-center parallax-section overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img alt="David Guetta Concert" class="w-full h-full object-cover"
+                src="https://azmfbhffgqqeqbxmkdqf.supabase.co/storage/v1/object/sign/Images/Screen-Shot-2021-09-07-at-3.50.33-PM.webp?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV9kMGEwNjY0NC0xYWI4LTQ1YWYtYWE0NS1kY2QwNDYzZjc2ZjUiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJJbWFnZXMvU2NyZWVuLVNob3QtMjAyMS0wOS0wNy1hdC0zLjUwLjMzLVBNLndlYnAiLCJpYXQiOjE3NzA4MjUwNjAsImV4cCI6MTc3MzQxNzA2MH0.RzLvJnSQz3N0NoTfkAm41bvOqrQqn-4aOWdjhp7qUzs" />
+            <div class="absolute inset-0 bg-black/60 z-10"></div>
+            <div class="absolute inset-0 bg-gradient-to-r from-background-dark via-transparent to-transparent z-10">
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-20 w-full">
+            <div class="border-l-4 border-primary pl-8 max-w-2xl">
+                <span class="text-accent font-bold tracking-widest uppercase text-sm mb-2 block">Case Study</span>
+                <h2 class="text-6xl md:text-8xl font-display font-bold text-white uppercase leading-none mb-6">David
+                    <br />Guetta
+                </h2>
+                <p class="text-xl text-gray-200 mb-8 font-light leading-relaxed">
+                    World renowned DJ David Guetta performed live in Dubai from the Burj Al Arab helipad as part of his
+                    United at Home charity event. We delivered the entire production setup 200m in the air.
+                </p>
+                <a class="inline-flex items-center gap-3 text-white border border-white/30 px-6 py-3 hover:bg-white hover:text-black transition-all duration-300 uppercase tracking-widest text-xs font-bold"
+                    href="#">
+                    View Project Details <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                </a>
+            </div>
+        </div>
+    </section>
+    <section class="py-24 bg-background-dark" id="services">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-primary font-display font-bold tracking-[0.2em] uppercase text-sm">Capabilities</span>
+                <h2 class="text-4xl md:text-6xl font-display font-bold text-white uppercase mt-2">Our Services</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-1">
+                <div class="group relative h-80 bg-[#131b26] overflow-hidden border border-white/5 hover:z-10 hover:border-primary/50 transition-all duration-300 ease-out"
+                    style="will-change: border-color, z-index;">
+                    <img alt="Event Production"
+                        class="absolute inset-0 w-full h-full object-cover opacity-40 group-hover:opacity-20 group-hover:scale-110 transition-all duration-700 ease-out"
+                        style="will-change: transform, opacity;"
+                        src="https://azmfbhffgqqeqbxmkdqf.supabase.co/storage/v1/object/sign/Images/kyle-loftus-6oLabfCwBME-unsplash.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV9kMGEwNjY0NC0xYWI4LTQ1YWYtYWE0NS1kY2QwNDYzZjc2ZjUiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJJbWFnZXMva3lsZS1sb2Z0dXMtNm9MYWJmQ3dCTUUtdW5zcGxhc2guanBnIiwiaWF0IjoxNzcwODI1NzQxLCJleHAiOjE3NzM0MTc3NDF9.YoarmjyNhj2zfTBY2KXkG5V3fEb91i8WcrTwcyGGOSI" />
+                    <div class="absolute inset-0 p-8 flex flex-col justify-end">
+                        <span
+                            class="text-5xl font-display font-bold text-white/5 absolute top-4 right-4 group-hover:text-primary/20 transition-colors duration-300 ease-out"
+                            style="will-change: color;">01</span>
+                        <h3 class="text-2xl font-display font-bold text-white mb-2 uppercase group-hover:translate-x-2 transition-transform duration-300 ease-out"
+                            style="will-change: transform;">
+                            Event Production</h3>
+                        <p class="text-gray-400 text-sm opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition-all duration-400 ease-out"
+                            style="will-change: transform, opacity;">
+                            End-to-end management for concerts, festivals, and corporate gatherings.</p>
+                    </div>
+                </div>
+                <div class="group relative h-80 bg-[#131b26] overflow-hidden border border-white/5 hover:z-10 hover:border-primary/50 transition-all duration-300 ease-out"
+                    style="will-change: border-color, z-index;">
+                    <img alt="Audio Solutions"
+                        class="absolute inset-0 w-full h-full object-cover opacity-40 group-hover:opacity-20 group-hover:scale-110 transition-all duration-700 ease-out"
+                        style="will-change: transform, opacity;"
+                        src="https://azmfbhffgqqeqbxmkdqf.supabase.co/storage/v1/object/sign/Images/egor-komarov-36H1exLSfIw-unsplash.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV9kMGEwNjY0NC0xYWI4LTQ1YWYtYWE0NS1kY2QwNDYzZjc2ZjUiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJJbWFnZXMvZWdvci1rb21hcm92LTM2SDFleExTZkl3LXVuc3BsYXNoLmpwZyIsImlhdCI6MTc3MDgyNTc4MSwiZXhwIjoxNzczNDE3NzgxfQ.Un1qra-B8j48eOe632CkvGz68hqrXOvtkrKf_amXTLQ" />
+                    <div class="absolute inset-0 p-8 flex flex-col justify-end">
+                        <span
+                            class="text-5xl font-display font-bold text-white/5 absolute top-4 right-4 group-hover:text-primary/20 transition-colors duration-300 ease-out"
+                            style="will-change: color;">02</span>
+                        <h3 class="text-2xl font-display font-bold text-white mb-2 uppercase group-hover:translate-x-2 transition-transform duration-300 ease-out"
+                            style="will-change: transform;">
+                            Audio Solutions</h3>
+                        <p class="text-gray-400 text-sm opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition-all duration-400 ease-out"
+                            style="will-change: transform, opacity;">
+                            State-of-the-art sound systems for immersive auditory experiences.</p>
+                    </div>
+                </div>
+                <div class="group relative h-80 bg-[#131b26] overflow-hidden border border-white/5 hover:z-10 hover:border-primary/50 transition-all duration-300 ease-out"
+                    style="will-change: border-color, z-index;">
+                    <img alt="Lighting Solutions"
+                        class="absolute inset-0 w-full h-full object-cover opacity-40 group-hover:opacity-20 group-hover:scale-110 transition-all duration-700 ease-out"
+                        style="will-change: transform, opacity;"
+                        src="https://azmfbhffgqqeqbxmkdqf.supabase.co/storage/v1/object/sign/Images/hossein-nasr-_oOjmaGtFzw-unsplash.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV9kMGEwNjY0NC0xYWI4LTQ1YWYtYWE0NS1kY2QwNDYzZjc2ZjUiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJJbWFnZXMvaG9zc2Vpbi1uYXNyLV9vT2ptYUd0Rnp3LXVuc3BsYXNoLmpwZyIsImlhdCI6MTc3MDgyNTgxMiwiZXhwIjoxNzczNDE3ODEyfQ.GOaxrq4rPOBdt4DQ8uJe0ceLu9zfW_q0mRy5mlJo0xs" />
+                    <div class="absolute inset-0 p-8 flex flex-col justify-end">
+                        <span
+                            class="text-5xl font-display font-bold text-white/5 absolute top-4 right-4 group-hover:text-primary/20 transition-colors duration-300 ease-out"
+                            style="will-change: color;">03</span>
+                        <h3 class="text-2xl font-display font-bold text-white mb-2 uppercase group-hover:translate-x-2 transition-transform duration-300 ease-out"
+                            style="will-change: transform;">
+                            Lighting Solutions</h3>
+                        <p class="text-gray-400 text-sm opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition-all duration-400 ease-out"
+                            style="will-change: transform, opacity;">
+                            Dynamic lighting design that sets the perfect atmosphere.</p>
+                    </div>
+                </div>
+                <div class="group relative h-80 bg-[#131b26] overflow-hidden border border-white/5 hover:z-10 hover:border-primary/50 transition-all duration-300 ease-out"
+                    style="will-change: border-color, z-index;">
+                    <img alt="Video Solutions"
+                        class="absolute inset-0 w-full h-full object-cover opacity-40 group-hover:opacity-20 group-hover:scale-110 transition-all duration-700 ease-out"
+                        style="will-change: transform, opacity;"
+                        src="https://azmfbhffgqqeqbxmkdqf.supabase.co/storage/v1/object/sign/Images/levi-stute-yDJlRBqK42A-unsplash.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV9kMGEwNjY0NC0xYWI4LTQ1YWYtYWE0NS1kY2QwNDYzZjc2ZjUiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJJbWFnZXMvbGV2aS1zdHV0ZS15REpsUkJxSzQyQS11bnNwbGFzaC5qcGciLCJpYXQiOjE3NzA4MjU4NTEsImV4cCI6MTc3MzQxNzg1MX0.25NnKdWG6nkLvOA-EmtQFIF25OtnnKRl57HNtXBllRY" />
+                    <div class="absolute inset-0 p-8 flex flex-col justify-end">
+                        <span
+                            class="text-5xl font-display font-bold text-white/5 absolute top-4 right-4 group-hover:text-primary/20 transition-colors duration-300 ease-out"
+                            style="will-change: color;">04</span>
+                        <h3 class="text-2xl font-display font-bold text-white mb-2 uppercase group-hover:translate-x-2 transition-transform duration-300 ease-out"
+                            style="will-change: transform;">
+                            Video Solutions</h3>
+                        <p class="text-gray-400 text-sm opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition-all duration-400 ease-out"
+                            style="will-change: transform, opacity;">
+                            High-resolution LED screens and projection mapping technologies.</p>
+                    </div>
+                </div>
+                <div class="group relative h-80 bg-[#131b26] overflow-hidden border border-white/5 hover:z-10 hover:border-primary/50 transition-all duration-300 ease-out"
+                    style="will-change: border-color, z-index;">
+                    <img alt="Scenic Solutions"
+                        class="absolute inset-0 w-full h-full object-cover opacity-40 group-hover:opacity-20 group-hover:scale-110 transition-all duration-700 ease-out"
+                        style="will-change: transform, opacity;"
+                        src="https://azmfbhffgqqeqbxmkdqf.supabase.co/storage/v1/object/sign/Images/sam-moghadam-d1svyyw_9-s-unsplash.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV9kMGEwNjY0NC0xYWI4LTQ1YWYtYWE0NS1kY2QwNDYzZjc2ZjUiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJJbWFnZXMvc2FtLW1vZ2hhZGFtLWQxc3Z5eXdfOS1zLXVuc3BsYXNoLmpwZyIsImlhdCI6MTc3MDgyNTg4OSwiZXhwIjoxNzczNDE3ODg5fQ._AKDRSzuYP4XTpEbqr2F76IKm-dV7g6gSN4OIGp6JRc" />
+                    <div class="absolute inset-0 p-8 flex flex-col justify-end">
+                        <span
+                            class="text-5xl font-display font-bold text-white/5 absolute top-4 right-4 group-hover:text-primary/20 transition-colors duration-300 ease-out"
+                            style="will-change: color;">05</span>
+                        <h3 class="text-2xl font-display font-bold text-white mb-2 uppercase group-hover:translate-x-2 transition-transform duration-300 ease-out"
+                            style="will-change: transform;">
+                            Scenic Solutions</h3>
+                        <p class="text-gray-400 text-sm opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition-all duration-400 ease-out"
+                            style="will-change: transform, opacity;">
+                            Custom stage building and set fabrication in our own workshops.</p>
+                    </div>
+                </div>
+                <div class="group relative h-80 bg-[#131b26] overflow-hidden border border-white/5 hover:z-10 hover:border-primary/50 transition-all duration-300 ease-out"
+                    style="will-change: border-color, z-index;">
+                    <img alt="Rental Services"
+                        class="absolute inset-0 w-full h-full object-cover opacity-40 group-hover:opacity-20 group-hover:scale-110 transition-all duration-700 ease-out"
+                        style="will-change: transform, opacity;"
+                        src="https://azmfbhffgqqeqbxmkdqf.supabase.co/storage/v1/object/sign/Images/vanilla-bear-films-Wnly2mV4YKw-unsplash.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV9kMGEwNjY0NC0xYWI4LTQ1YWYtYWE0NS1kY2QwNDYzZjc2ZjUiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJJbWFnZXMvdmFuaWxsYS1iZWFyLWZpbG1zLVdubHkybVY0WUt3LXVuc3BsYXNoLmpwZyIsImlhdCI6MTc3MDgyNTkyMSwiZXhwIjoxNzczNDE3OTIxfQ.1ENSmJDyxDuFTv1AakS6rQJLZwPpfydVnvnH0ZbON5E" />
+                    <div class="absolute inset-0 p-8 flex flex-col justify-end">
+                        <span
+                            class="text-5xl font-display font-bold text-white/5 absolute top-4 right-4 group-hover:text-primary/20 transition-colors duration-300 ease-out"
+                            style="will-change: color;">06</span>
+                        <h3 class="text-2xl font-display font-bold text-white mb-2 uppercase group-hover:translate-x-2 transition-transform duration-300 ease-out"
+                            style="will-change: transform;">
+                            Rental Services</h3>
+                        <p class="text-gray-400 text-sm opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition-all duration-400 ease-out"
+                            style="will-change: transform, opacity;">
+                            Top-tier equipment rental for professionals across the region.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="relative h-[60vh] flex items-center justify-end parallax-section overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img alt="Event Production" class="w-full h-full object-cover"
+                src="https://azmfbhffgqqeqbxmkdqf.supabase.co/storage/v1/object/sign/Images/toa-heftiba-jpVvaDocMvA-unsplash.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV9kMGEwNjY0NC0xYWI4LTQ1YWYtYWE0NS1kY2QwNDYzZjc2ZjUiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJJbWFnZXMvdG9hLWhlZnRpYmEtanBWdmFEb2NNdkEtdW5zcGxhc2guanBnIiwiaWF0IjoxNzcwODI2MDE1LCJleHAiOjE3NzM0MTgwMTV9.WypTLvoGFe11QZlx2-hu8mSSo6UpLoWtgGR2tBNO_3U" />
+            <div class="absolute inset-0 bg-primary/20 mix-blend-multiply z-10"></div>
+            <div class="absolute inset-0 bg-gradient-to-l from-black via-black/70 to-transparent z-10"></div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-20 w-full flex justify-end">
+            <div class="max-w-xl text-right">
+                <h2 class="text-5xl md:text-6xl font-display font-bold text-white uppercase leading-none mb-6">Your
+                    Premier <br /><span class="text-primary">Event Production</span><br /> Partner</h2>
+                <p class="text-lg text-gray-300 mb-8 font-light">
+                    At 3DB, we pride ourselves on being a leading event production company, specializing in a
+                    comprehensive range of disciplines including lighting, audio, video, scenic design, and rigging.
+                </p>
+            </div>
+        </div>
+    </section>
+    <section class="py-24 bg-[#0e1219] overflow-hidden relative">
+        <div class="absolute top-0 left-0 w-64 h-64 bg-primary/5 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 right-0 w-64 h-64 bg-accent/5 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-display font-bold text-white uppercase">Client <span
+                        class="text-blue-500">Stories</span></h2>
+            </div>
+            <div class="bg-background-card border border-white/5 p-8 md:p-12 relative rounded-sm shadow-2xl">
+                <span class="material-icons text-6xl text-primary/20 absolute top-8 left-8">format_quote</span>
+                <div class="relative z-10 text-center">
+                    <p class="text-xl md:text-2xl text-gray-300 italic font-light leading-relaxed mb-8">
+                        "World Climate Foundation recently used the 3DB crew to deliver our flagship event in Dubai
+                        during COP28. From the initial consultation to the day of the event, they were professional,
+                        efficient, and extremely knowledgeable. I would highly recommend 3DB to anyone in need of
+                        audiovisual equipment and expertise."
+                    </p>
+                    <div class="flex flex-col items-center">
+                        <div class="w-16 h-1 bg-primary mb-4"></div>
+                        <h4 class="text-white font-display font-bold uppercase text-lg">Patrycja Musial</h4>
+                        <p class="text-gray-500 text-sm uppercase tracking-wider">Production Director, World Climate
+                            Foundation</p>
+                    </div>
+                </div>
+                <span
+                    class="material-icons text-6xl text-primary/20 absolute bottom-8 right-8 rotate-180">format_quote</span>
+            </div>
+            <div class="flex justify-center gap-4 mt-8">
+                <button
+                    class="w-12 h-12 border border-white/10 hover:bg-primary hover:border-primary text-gray-400 hover:text-white rounded-full flex items-center justify-center transition-all">
+                    <span class="material-icons">west</span>
+                </button>
+                <button
+                    class="w-12 h-12 border border-white/10 hover:bg-primary hover:border-primary text-gray-400 hover:text-white rounded-full flex items-center justify-center transition-all">
+                    <span class="material-icons">east</span>
+                </button>
+            </div>
+        </div>
+    </section>
+    <section class="py-16 bg-background-dark border-t border-white/5" id="partners">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h3 class="text-center text-sm font-bold uppercase tracking-[0.2em] text-gray-500 mb-12">Trusted By Industry
+                Leaders</h3>
+            <div class="flex flex-wrap justify-center items-center gap-12 md:gap-20">
+                <div
+                    class="text-2xl font-display font-bold text-white opacity-50 hover:opacity-100 transition-opacity duration-300 cursor-pointer">
+                    CHAUVET</div>
+                <div
+                    class="text-2xl font-display font-bold text-white opacity-50 hover:opacity-100 transition-opacity duration-300 cursor-pointer">
+                    PIONEER DJ</div>
+                <div
+                    class="text-2xl font-display font-bold text-white opacity-50 hover:opacity-100 transition-opacity duration-300 cursor-pointer">
+                    YAMAHA</div>
+                <div
+                    class="text-2xl font-display font-bold text-white opacity-50 hover:opacity-100 transition-opacity duration-300 cursor-pointer">
+                    SHURE</div>
+                <div
+                    class="text-2xl font-display font-bold text-white opacity-50 hover:opacity-100 transition-opacity duration-300 cursor-pointer">
+                    SENNHEISER</div>
+            </div>
+        </div>
+    </section>
+    <section class="py-24 bg-background-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center mb-10">
+                <h2 class="text-2xl font-display font-bold text-white uppercase">Follow Us</h2>
+                <div class="flex gap-4">
+                    <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                            class="material-icons">public</span></a>
+                    <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                            class="material-icons">photo_camera</span></a>
+                </div>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="aspect-square bg-gray-800 relative group overflow-hidden cursor-pointer">
+                    <img alt="Social Post"
+                        class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuANlADZjXaGdPxZ645cyTMX3WXhVA34NjvpqLs6vt-clctoJdb45IZqXbioxb7xumFtxqQ-FBWE4WFrDeW-cZstVMtljjt6zibvpRGQSdgrL5tpgD7ryAPOq4rL3JsgdQ8I-pPqHlsf_mjqidqEjxTZ6XB5AfYhRF6MLdDfrEDN_aW8GFaB9xli8c_GIOVpwRedSrp16f5Kk3yf9TdwlDWKXQvotAzefN9AATJak8zW6NmP8ChmwtvV3mld_2XtgMg8HgRHi2-9xAw" />
+                    <div
+                        class="absolute inset-0 bg-primary/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                        <span class="material-icons text-white">visibility</span>
+                    </div>
+                </div>
+                <div class="aspect-square bg-gray-800 relative group overflow-hidden cursor-pointer">
+                    <img alt="Social Post"
+                        class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBk5bbt6TpkUo8g5dpq9qRp0FOt9ZEJrJRYKSNS6_IyoFjX3RgHL2naXXulLCWr5MiePa0jmJu7NGP9VlGy1XrCJWoQkpgQKgRmPnrbPOuxaSsaxRLkmeRClDFw2nQ2JmB3FWG-2M-aEAgbfNZ4eGz3REVrSXteYpSgaIxs7G3CFyUKjRNzuBgdBLvY1cM18iemuJeyvIZrKJJ9s2e7868P27yqHbIWlWe-l5za4By9XywF_ecAHRHWT0n_VBfM6gFHDwPancDRyTE" />
+                    <div
+                        class="absolute inset-0 bg-primary/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                        <span class="material-icons text-white">visibility</span>
+                    </div>
+                </div>
+                <div class="aspect-square bg-gray-800 relative group overflow-hidden cursor-pointer">
+                    <img alt="Social Post"
+                        class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNQURXf7lW1WPo37MTOju1v3kpFCY76_2qG4BqTadUxFSw9O0uyv4jWgGwr_825_2FVvpJhFwI5wJ_Fs1xygmuX_BX2JmytR6HOLp6I9pDVfswO7Gq7QFuPOeHIwafKCqsl5WflmxnlMlP9jJtY0qG984R8Q9g5gPU0YLzo-x0pJqiETRDxvZIw9B6Pvr3obXSNg5xnYvnCEf25gxxZ_xVOQ76gUVXj5QRi5dzaBaOeqgP1hXuQ6oUZsIop_jzyPX5hrotRwD_rNs" />
+                    <div
+                        class="absolute inset-0 bg-primary/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                        <span class="material-icons text-white">visibility</span>
+                    </div>
+                </div>
+                <div class="aspect-square bg-gray-800 relative group overflow-hidden cursor-pointer">
+                    <img alt="Social Post"
+                        class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIUW-UQ_NXT_r7J6efZS9YYWDdirxHrdMJbiwfkGCDRcZROd-E6lzl2g88MR9x3VEncf4cgwESKSh0OOX4QKCO4Sh0UK9eEXlkF3skOuVYD6-ybod5ze2_HJUgfeN--42INGaZM78mK0DQogm7YzWMLti3n3M_8BHO-rHSNC_uibIQThTBzLmPp7qAGH-AihUCshSFF7XwCImTzP2Nnejj5zJ4ejXRrw6zqWaEKmNAc7xtBUfzwyf6lKbD_X-pWS11nqKIpyUHyPY" />
+                    <div
+                        class="absolute inset-0 bg-primary/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                        <span class="material-icons text-white">visibility</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="py-24 bg-[#080b10] border-t border-white/10 relative overflow-hidden" id="contact">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                <div>
+                    <h2 class="text-4xl md:text-6xl font-display font-bold text-white mb-6 uppercase tracking-tight">
+                        Ready to build <br />something <span class="text-primary">Iconic?</span></h2>
+                    <p class="text-xl text-gray-400 mb-10 max-w-md">Let's discuss your next project. Our team is ready
+                        to bring your vision to life.</p>
+                    <div class="space-y-8 mt-12">
+                        <div
+                            class="group flex items-center gap-6 p-4 border border-white/5 hover:border-primary/30 hover:bg-white/5 transition-all rounded-sm cursor-pointer">
+                            <div
+                                class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-colors">
+                                <span class="material-icons">email</span>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-bold uppercase text-xs tracking-wider mb-1">Email Us</h4>
+                                <a class="text-xl text-gray-300 group-hover:text-white font-display"
+                                    href="mailto:hello@3dbproduction.com">hello@3dbproduction.com</a>
+                            </div>
+                        </div>
+                        <div
+                            class="group flex items-center gap-6 p-4 border border-white/5 hover:border-primary/30 hover:bg-white/5 transition-all rounded-sm cursor-pointer">
+                            <div
+                                class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-colors">
+                                <span class="material-icons">phone</span>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-bold uppercase text-xs tracking-wider mb-1">Call Us</h4>
+                                <a class="text-xl text-gray-300 group-hover:text-white font-display"
+                                    href="tel:+97140000000">+971 4 000 0000</a>
+                            </div>
+                        </div>
+                        <div
+                            class="group flex items-center gap-6 p-4 border border-white/5 hover:border-primary/30 hover:bg-white/5 transition-all rounded-sm cursor-pointer">
+                            <div
+                                class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-colors">
+                                <span class="material-icons">location_on</span>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-bold uppercase text-xs tracking-wider mb-1">Visit Us</h4>
+                                <p class="text-sm text-gray-300 group-hover:text-white">Dubai Investment Park 2, Dubai,
+                                    UAE</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-background-card p-8 md:p-10 rounded-sm border border-white/5 shadow-2xl">
+                    <h3 class="text-2xl font-display font-bold text-white uppercase mb-6">Request A Quote</h3>
+                    <form class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-xs uppercase tracking-wider text-gray-500 mb-2"
+                                    for="name">Name</label>
+                                <input
+                                    class="w-full bg-background-dark border border-white/10 rounded-sm px-4 py-3 text-white focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors"
+                                    id="name" placeholder="John Doe" type="text" />
+                            </div>
+                            <div>
+                                <label class="block text-xs uppercase tracking-wider text-gray-500 mb-2"
+                                    for="company">Company</label>
+                                <input
+                                    class="w-full bg-background-dark border border-white/10 rounded-sm px-4 py-3 text-white focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors"
+                                    id="company" placeholder="Company Ltd." type="text" />
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-xs uppercase tracking-wider text-gray-500 mb-2"
+                                for="email">Email</label>
+                            <input
+                                class="w-full bg-background-dark border border-white/10 rounded-sm px-4 py-3 text-white focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors"
+                                id="email" placeholder="john@example.com" type="email" />
+                        </div>
+                        <div>
+                            <label class="block text-xs uppercase tracking-wider text-gray-500 mb-2"
+                                for="service">Service</label>
+                            <select
+                                class="w-full bg-background-dark border border-white/10 rounded-sm px-4 py-3 text-white focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors"
+                                id="service">
+                                <option>Event Production</option>
+                                <option>Audio/Visual</option>
+                                <option>Custom Fabrication</option>
+                                <option>Rental Services</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs uppercase tracking-wider text-gray-500 mb-2"
+                                for="message">Project Details</label>
+                            <textarea
+                                class="w-full bg-background-dark border border-white/10 rounded-sm px-4 py-3 text-white focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors"
+                                id="message" placeholder="Tell us about your project..." rows="4"></textarea>
+                        </div>
+                        <button
+                            class="w-full bg-primary hover:bg-blue-600 text-white font-bold uppercase tracking-widest py-4 rounded-sm transition-all shadow-lg shadow-primary/20 hover:shadow-primary/40"
+                            type="button">
+                            Send Request
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div
+            class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-20 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center text-xs text-gray-600 uppercase tracking-wider">
+            <p>© 2026 3DB Production. All rights reserved.</p>
+            <div class="flex gap-6 mt-4 md:mt-0">
+                <a class="hover:text-white transition-colors" href="#">Privacy Policy</a>
+                <a class="hover:text-white transition-colors" href="#">Terms of Service</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vanta.js Net Initialization -->
+    <script>
+        VANTA.NET({
+            el: "#vanta-background",
+            mouseControls: true,
+            touchControls: true,
+            gyroControls: false,
+            minHeight: 200.00,
+            minWidth: 200.00,
+            scale: 1.00,
+            scaleMobile: 1.00,
+            color: 0x4899d0,
+            backgroundColor: 0x141415,
+            points: 8.00,
+            maxDistance: 11.00,
+            spacing: 16.00
+        })
+    </script>
+</body>
+
+</html>
